@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:0d3b3b,100:00F7F7&height=230&section=header&text=HARSH%20RAJ&fontSize=58&fontColor=00F7F7&fontAlignY=35&desc=Solo%20Full-Stack%20%2B%20AI%20Developer&descSize=20&descAlignY=56&animation=twinkling" width="100%"/>
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:0d3b3b,100:00F7F7&height=230&section=header&text=HARSH%20RAJ&fontSize=58&fontColor=00F7F7&fontAlignY=35&desc=Solo%20Full-Stack%20%2B%20AI%20Developer&descSize=20&descAlignY=56&animation=twinkling" width="100%"/>
 
 <img src="./hologram.gif" width="200" alt="Harsh Raj Hologram"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00F7F7&center=true&vCenter=true&width=600&lines=Building+full-stack+%2B+AI+products+solo;FastAPI+%C2%B7+React+%C2%B7+Ollama+%C2%B7+Groq+%C2%B7+Firebase;Crypto%2FForex+trader+%7C+Pine+Script+strategist;IIT+Patna+%7C+CPI+9.79%2F10;Shipping+real+products%2C+not+just+demos" alt="Typing SVG"/>
-
 <br/>
 
 [![Email](https://img.shields.io/badge/Email-harshraj9428%40gmail.com-00F7F7?style=for-the-badge&logo=gmail&logoColor=black)](mailto:harshraj9428@gmail.com)
