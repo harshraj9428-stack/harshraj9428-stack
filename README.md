@@ -44,7 +44,7 @@ philosophy: "Build it end-to-end. Ship it. Move to the next one."
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,vite,ts,js,tailwind,firebase,sqlite,git,vercel,railway,html,css&perline=8"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,vite,ts,js,tailwind,firebase,sqlite,git,vercel,railway,html,css,kotlin,java,androidstudio,gradle,electron,nodejs&perline=10"/>
 
 <br/><br/>
 
@@ -57,6 +57,9 @@ philosophy: "Build it end-to-end. Ship it. Move to the next one."
 ![PineScript](https://img.shields.io/badge/Pine_Script-131722?style=flat-square&logo=tradingview&logoColor=white)
 ![Binance](https://img.shields.io/badge/Binance_API-F0B90B?style=flat-square&logo=binance&logoColor=black)
 ![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android_APKs-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 </div>
 
@@ -126,13 +129,42 @@ Fully local personal AI assistant — voice, vision, Gmail/Calendar integration,
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 **🌱 MannMitra**
 <br/>
 <sub>React · FastAPI · Groq · Firebase</sub>
 <br/><br/>
 Mental wellness companion for JEE/NEET aspirants with crisis detection & KIRAN helpline integration.
+
+</td>
+<td width="50%" valign="top">
+
+**🌐 Arc Browser**
+<br/>
+<sub>Electron · React 19 · TypeScript · Tailwind · Ollama</sub>
+<br/><br/>
+AI-first desktop browser — deep research, web action agent, knowledge graph, ghost tabs, split view, command palette, built-in adblock & local AI sidebar.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🏹 ArrowDrift (APK)**
+<br/>
+<sub>Kotlin · Jetpack Compose · Android</sub>
+<br/><br/>
+Native Android arrow-escape puzzle game. Lightweight APK (under 5 MB), shipped straight from a landing page.
+
+</td>
+<td width="50%" valign="top">
+
+**🎙️ SpeakFlow (APK)**
+<br/>
+<sub>Kotlin · Android</sub>
+<br/><br/>
+Android app for speaking practice and flow, built and shipped as a standalone APK.
 
 </td>
 </tr>
