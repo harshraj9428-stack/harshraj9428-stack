@@ -68,15 +68,6 @@ philosophy: "Build it end-to-end. Ship it. Move to the next one."
 <tr>
 <td width="50%" valign="top">
 
-**🤖 Charu Bot**
-<br/>
-<sub>Python · Groq Llama-3.3-70B · SQLite · Railway</sub>
-<br/><br/>
-Telegram AI companion with persistent memory, mood state machine (HAPPY/ANNOYED/CARING…), proactive messaging & GIF support.
-
-</td>
-<td width="50%" valign="top">
-
 **📊 AutoTrader Pro**
 <br/>
 <sub>FastAPI · React · Binance Testnet · Ollama</sub>
@@ -84,8 +75,6 @@ Telegram AI companion with persistent memory, mood state machine (HAPPY/ANNOYED/
 Full-stack AI crypto trading dashboard — live signals, ATR-based setups, WebSocket data feed, kill switch.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **💎 Sri Ganesh Gems**
@@ -95,6 +84,8 @@ Full-stack AI crypto trading dashboard — live signals, ATR-based setups, WebSo
 Luxury gemstone catalogue with Vedic astrology (Rashi Ratna) recommendations & WhatsApp enquiry flow.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🔮 AstroGem AI**
@@ -104,8 +95,6 @@ Luxury gemstone catalogue with Vedic astrology (Rashi Ratna) recommendations & W
 Computer-vision gemstone analyzer + Vedic astrology recommendation engine, deployed on Railway.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **💸 SplitTruth**
@@ -115,6 +104,8 @@ Computer-vision gemstone analyzer + Vedic astrology recommendation engine, deplo
 Group expense tracker with Trust Scores & ghost-payer detection, receipt-ledger aesthetic.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **📈 FPE — Financial Personality Engine**
@@ -124,8 +115,6 @@ Group expense tracker with Trust Scores & ghost-payer detection, receipt-ledger 
 Indian bank SMS parser, budget/goals PWA with an AI financial advisor.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🧠 SAMI v2.0**
@@ -135,7 +124,9 @@ Indian bank SMS parser, budget/goals PWA with an AI financial advisor.
 Fully local personal AI assistant — voice, vision, Gmail/Calendar integration, RAG knowledge base.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 **🌱 MannMitra**
 <br/>
@@ -147,7 +138,7 @@ Mental wellness companion for JEE/NEET aspirants with crisis detection & KIRAN h
 </tr>
 </table>
 
-> 📌 Swap the project titles above into links (`[Charu Bot](your-repo-url)`) once this is live in your profile repo.
+> 📌 Swap the project titles above into links (`[AutoTrader Pro](your-repo-url)`) once this is live in your profile repo.
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a0a0a,100:00F7F7&height=3&width=100%"/>
 
@@ -183,7 +174,6 @@ Mental wellness companion for JEE/NEET aspirants with crisis detection & KIRAN h
   │
   ├─ ✅ Capstone-I (DailyTrack) — AI routine tracker, submitted
   ├─ ✅ Sri Ganesh Gems — live e-commerce catalogue on Vercel
-  ├─ ✅ Charu Bot v2 — memory + mood engine, deployed
   ├─ 🔄 Deepening ML fundamentals — KNN, decision trees, ensembles
   ├─ 🔄 Refining ETH/BTC futures strategy — Wyckoff + SMC + ICT
   └─ 🎯 Next build — Interactive "How a Laptop Works" visualizer
